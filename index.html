@@ -1,58 +1,64 @@
 <!doctype html>
-<html lang="zh-CN">
-<head>
+<html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#101112"><meta name="description" content="AceForge 无畏契约高光剪辑台。识别击杀、对齐音乐节拍，在本地剪出你的集锦。">
-<title>AceForge | 无畏契约高光剪辑台</title>
-<link rel="icon" href="./media/mark.png"><link rel="stylesheet" href="./site.css?v=forge-night">
-</head>
-<body id="top">
-<header><div class="shell bar">
-<a href="#top" class="brand"><img src="./media/mark.png" alt="" width="36" height="36">AceForge</a>
-<nav aria-label="主导航"><a href="#effects">效果放映室</a><a href="#release">版本信息</a></nav>
-<a class="nav-download" href="https://github.com/dovthaaaa/aceforge-download/releases/download/v0.2.0/AceForge-Setup-0.2.0-x64.exe" download>下载 Windows 版 <span>↘</span></a>
-</div></header>
-<main>
-<section class="hero"><div class="shell cover">
-<div class="art" aria-hidden="true"><div class="arena"></div><div class="slashes"></div><div class="halo"></div><img class="sculpt" src="./media/forge-relief.webp" alt="" fetchpriority="high"></div>
-<div class="hero-copy"><p class="eyeline"><i></i>无畏契约高光剪辑台</p>
-<h1>Ace<span>Forge</span><i>.</i></h1>
-<h2>把击杀剪成高光。</h2>
-<p class="intro">自动找出击杀与连杀，把命中瞬间对齐音乐重拍。<br class="desktop">从一整局录像，到一段属于你的集锦。</p>
-<div class="actions"><a class="primary" href="https://github.com/dovthaaaa/aceforge-download/releases/download/v0.2.0/AceForge-Setup-0.2.0-x64.exe" download><i class="win" aria-hidden="true"></i>下载 Windows 版<span>↓</span></a><a class="watch" href="#effects"><i aria-hidden="true">▶</i>试看效果</a></div>
-<p class="spec">v0.2.0 <b> / </b> Windows x64 <b> / </b> 186 MiB</p>
-</div>
-</div></section>
-<div class="features"><div class="shell feature-row"><span><b>⌖</b>击杀与连杀识别</span><span><b>♬</b>音乐重拍对齐</span><span><b>▤</b>时间线剪辑</span><span><b>▣</b>本地视频导出</span></div></div>
-<section class="shell effects" id="effects">
-<div class="heading"><div><p class="eyeline"><i></i>效果预设</p><h2>效果放映室</h2></div><p>从 18 款预设中，挑了三款给你试看。</p></div>
-<div class="theater"><div class="screen"><img id="footage" src="./media/look-neon.jpg" alt="霓虹竞技的实战画面"><button id="play" type="button" aria-label="播放霓虹竞技预览" aria-pressed="false">▶</button><div class="screen-caption"><span id="screen-name">霓虹竞技</span><span>实战画面</span></div></div>
-<div class="playlist" aria-label="选择效果预览">
-<button class="choice" data-id="look-neon" aria-pressed="true"><img src="./media/look-neon.jpg" alt=""><span><small>调色</small><strong>霓虹竞技</strong></span><i>↗</i></button>
-<button class="choice" data-id="look-chrome" aria-pressed="false"><img src="./media/look-chrome.jpg" alt=""><span><small>调色</small><strong>银盐黑白</strong></span><i>↗</i></button>
-<button class="choice" data-id="transition-flare" aria-pressed="false"><img src="./media/transition-flare.jpg" alt=""><span><small>转场</small><strong>白光过渡</strong></span><i>↗</i></button>
+<meta name="theme-color" content="#101215"><meta name="description" content="AceForge 无畏契约高光剪辑台。在本机识别击杀、同步重拍，在剪辑台实时预览并导出你的集锦。">
+<title>AceForge · 无畏契约高光剪辑台</title>
+<link rel="stylesheet" href="./media/relief.css?v=0.2.10"><link rel="icon" href="./media/mark.png"><link rel="stylesheet" href="./site.css?v=0.2.10-wordmark">
+</head><body id="top">
+<header class="shell bar"><a class="brand" href="#top"><img src="./media/mark.png" width="35" height="35" alt=""><span class="brand-wordmark">AceForge</span></a>
+<nav aria-label="主导航"><a href="#effects">实机预览</a><a href="#workflow">剪辑功能</a><a href="#release">版本下载</a></nav></header>
+<main><section class="shell hero">
+<div class="hero-copy"><p class="kicker">无畏契约高光剪辑台</p><h1>让每次击杀<br>落在<span>重拍。</span></h1>
+<p class="intro">从整局录像中找出击杀与连杀，选一段喜欢的音乐，把命中瞬间剪进节奏。</p>
+<a class="primary" href="https://github.com/dovthaaaa/aceforge-download/releases/download/v0.2.10/AceForge-Setup-0.2.10-x64.exe?build=studio-ui" download>下载 Windows 版 <span aria-hidden="true">↓</span></a>
+<p class="meta">v0.2.10　/　Windows x64　/　371 MiB</p></div>
+<button class="relief hero-relief" type="button" data-relief aria-label="互动 AceForge 标志，移动鼠标、拖动或使用方向键旋转"><span class="relief-plane"><img src="./media/forge-relief.webp" alt="" width="760" height="620" fetchpriority="high"></span></button>
+</section><section class="shell screening"><div class="screening-title"><p class="kicker">实机样片</p><h2>预设放映室</h2><p>选择一款效果，观看切刀画面的收尾与镜头之间的过渡。</p></div>
+<section id="effects" class="theater" aria-label="预设实机预览">
+<div class="monitor"><video id="film" muted playsinline preload="none" poster="./media/ending-tv.jpg?v=0.2.10" aria-label="电视关机实机样片"></video>
+<button type="button" id="play" aria-label="播放电视关机预览" aria-pressed="false">▶</button></div>
+<div class="screen-heading"><strong id="name">电视关机</strong><span>实机预览</span></div>
+<div class="choices" role="group" aria-label="选择预设样片">
+<button aria-pressed="true" data-film="ending-tv">电视关机</button><button aria-pressed="false" data-film="ending-signalOut">RGB 信号闭幕</button><button aria-pressed="false" data-film="transition-corner">左上拉升曝光</button></div>
+</section></section>
+<section class="workflow" id="workflow"><div class="shell">
+<h2>从对局到成片</h2><div class="steps">
+<article><h3>挑出高光</h3><p>扫描录像，按精彩度比较候选片段。从击杀前开始回看，逐帧微调标记。</p></article>
+<article><h3>让击杀卡点</h3><p>拖入配乐，选择高潮。时间线根据击杀标记安排剪点，让重拍对上命中。</p></article>
+<article><h3>实时试看</h3><p>在剪辑台点击「播放整片」即可试看剪辑和配乐。击杀和片尾慢动作会静音游戏声，音乐继续播放。</p></article>
 </div></div></section>
-<section class="release" id="release"><div class="shell release-row"><div><p class="eyeline"><i></i>当前版本 · v0.2.0</p><h2>Windows 桌面版</h2><p>含击杀扫描、高潮卡点、整片预览与自动更新。</p></div><a class="primary" href="https://github.com/dovthaaaa/aceforge-download/releases/download/v0.2.0/AceForge-Setup-0.2.0-x64.exe" download>下载安装包<span>↓</span></a></div></section>
-</main>
-<footer class="shell"><a href="#top" class="brand"><img src="./media/mark.png" alt="" width="28" height="28">AceForge</a><a href="#top">回到顶部 ↑</a></footer>
+<section id="release" class="shell release"><div><p class="kicker">剪辑工作室 · v0.2.10</p><h2>下载 AceForge</h2><p>Windows x64 · 371 MiB · 在本机处理录像与配乐</p><p>大画面连着时间线，点击「播放整片」即可实时试看。支持深浅主题。</p></div>
+<a class="primary" href="https://github.com/dovthaaaa/aceforge-download/releases/download/v0.2.10/AceForge-Setup-0.2.10-x64.exe?build=studio-ui" download>下载安装包 <span aria-hidden="true">↓</span></a></section>
+</main><footer class="shell"><span>AceForge</span><a href="#top">回到顶部 ↑</a></footer>
 <script>
-const choices = Array.from(document.querySelectorAll('.choice'));
-const film = document.getElementById('footage');
-const play = document.getElementById('play');
-let selected = choices[0];
-let playing = false;
-function preview(button, animate) {
-  selected = button;
-  playing = animate;
-  const name = button.querySelector('strong').textContent;
-  choices.forEach(item => item.setAttribute('aria-pressed',String(item === selected)));
-  film.src = './media/' + button.dataset.id + (animate ? '.gif' : '.jpg');
-  film.alt = name + '的实战画面';
-  document.getElementById('screen-name').textContent = name;
-  play.textContent = animate ? 'Ⅱ' : '▶';
-  play.setAttribute('aria-pressed',String(animate));
-  play.setAttribute('aria-label',(animate ? '停止' : '播放') + name + '预览');
+const film = document.querySelector('#film');
+const play = document.querySelector('#play');
+const buttons = [...document.querySelectorAll('[data-film]')];
+let current = buttons[0];
+function sync() {
+  const playing = !film.paused && !film.ended;
+  play.textContent = playing ? 'Ⅱ' : '▶';
+  play.setAttribute('aria-pressed', String(playing));
+  play.setAttribute('aria-label', (playing ? '暂停' : '播放') + current.textContent + '预览');
 }
-choices.forEach(button => button.onclick = () => preview(button,true));
-play.onclick = () => preview(selected,!playing);
-</script></body></html>
+async function start() {
+  if (!film.getAttribute('src')) film.src = './media/' + current.dataset.film + '.mp4?v=0.2.10';
+  try { await film.play(); } catch (error) { if (error.name !== 'AbortError') sync(); }
+}
+for (const button of buttons) button.onclick = () => {
+  if (current !== button) {
+    film.pause(); film.removeAttribute('src');
+    current = button;
+    film.poster = './media/' + current.dataset.film + '.jpg?v=0.2.10';
+    film.load();
+    document.querySelector('#name').textContent = current.textContent;
+    film.setAttribute('aria-label', current.textContent + '实机样片');
+    buttons.forEach(item => item.setAttribute('aria-pressed',String(item === current)));
+  }
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) start();
+  sync();
+};
+play.onclick = () => film.paused ? start() : film.pause();
+for (const event of ['play','pause','ended','emptied']) film.addEventListener(event,sync);
+new IntersectionObserver(([entry]) => { if (!entry.isIntersecting) film.pause(); }).observe(film);
+</script><script src="./media/relief.js?v=0.2.10"></script></body></html>
